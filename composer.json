@@ -2,6 +2,12 @@
 	"name": "b13/annotate",
 	"type": "typo3-cms-extension",
 	"description": "Annotate and commenting system - Main extension for providing record-based annotations",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=annotate",
+	"support": {
+		"docs": "https://github.com/b13/annotate#readme",
+		"source": "https://github.com/b13/annotate",
+		"issues": "https://github.com/b13/annotate/issues"
+	},
 	"require": {
 		"typo3/cms-core": "^12.4 || ^13.4 || ^14.3"
 	},
